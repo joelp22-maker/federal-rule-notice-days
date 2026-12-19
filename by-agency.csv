@@ -1,97 +1,99 @@
 agency,rules,shortest_notice_days_ours,median_notice_days_ours,longest_notice_days_ours,rules_under_30_days_ours,last_read
-Federal Aviation Administration,231,-21,35,167,52,2026-12-07
-Environmental Protection Agency,81,0,32,62,22,2026-12-07
-National Oceanic and Atmospheric Administration,70,-46,0,903,52,2026-12-07
-Coast Guard,66,-3,2,1004,55,2026-12-07
-Food and Drug Administration,47,-66,0,2559,37,2026-12-07
-Pipeline and Hazardous Materials Safety Administration,47,15,154,252,1,2026-12-07
-Federal Communications Commission,35,0,30,1096,16,2026-12-07
-Personnel Management Office,23,-52,30,92,8,2026-12-07
-National Credit Union Administration,22,0,33,792,4,2026-12-07
-Centers for Medicare & Medicaid Services,17,0,59,365,5,2026-12-07
-Nuclear Regulatory Commission,16,-2,48,77,4,2026-12-07
-Fish and Wildlife Service,15,-1,30,1440,5,2026-12-07
-Office of the Secretary,15,0,31,109,4,2026-12-07
-Agricultural Marketing Service,14,0,31,578,3,2026-12-07
-Homeland Security Department,11,-5,30,61,5,2026-12-07
-Postal Service,11,0,30,214,5,2026-12-07
-Drug Enforcement Administration,10,0,0,31,7,2026-12-07
-Federal Railroad Administration,10,30,30,30,0,2026-12-07
-State Department,10,0,28,735,5,2026-12-07
-Surface Mining Reclamation and Enforcement Office,9,20,30,32,1,2026-12-07
-Energy Department,8,30,112,180,0,2026-12-07
-Internal Revenue Service,8,0,16,62,4,2026-12-07
-Children and Families Administration,7,32,60,61,0,2026-12-07
-Consumer Product Safety Commission,7,0,60,107,2,2026-12-07
-Federal Reserve System,7,0,31,60,2,2026-12-07
-Foreign Assets Control Office,7,-2,0,0,7,2026-12-07
-U.S. Customs and Border Protection,7,0,1,61,5,2026-12-07
-Commodity Futures Trading Commission,6,0,30,60,2,2026-12-07
-Industry and Security Bureau,6,-2,0,120,5,2026-12-07
-National Park Service,6,21,30,32,1,2026-12-07
-Justice Department,5,0,30,31,2,2026-12-07
-Mine Safety and Health Administration,5,32,32,32,0,2026-12-07
-National Highway Traffic Safety Administration,5,0,0,61,3,2026-12-07
-Securities and Exchange Commission,5,0,0,939,4,2026-12-07
-Small Business Administration,5,0,0,60,3,2026-12-07
-Commerce Department,4,0,0,0,4,2026-12-07
-Copyright Royalty Board,4,0,0,0,4,2026-12-07
-Education Department,4,0,138,365,1,2026-12-07
-Federal Contract Compliance Programs Office,4,21,31,66,1,2026-12-07
-Federal Deposit Insurance Corporation,4,0,20,62,2,2026-12-07
-Alcohol and Tobacco Tax and Trade Bureau,3,30,30,30,0,2026-12-07
-Consumer Financial Protection Bureau,3,32,32,32,0,2026-12-07
-Executive Office for Immigration Review,3,0,30,41,1,2026-12-07
-Federal Trade Commission,3,0,0,36,2,2026-12-07
-Financial Crimes Enforcement Network,3,-1,30,729,1,2026-12-07
-Forest Service,3,29,30,30,1,2026-12-07
-Health and Human Services Department,3,-1,0,62,2,2026-12-07
-Rural Housing Service,3,0,60,630,1,2026-12-07
-"Alcohol, Tobacco, Firearms, and Explosives Bureau",2,31,31,31,0,2026-12-07
-Animal and Plant Health Inspection Service,2,32,184,337,0,2026-12-07
-Comptroller of the Currency,2,33,60,87,0,2026-12-07
-Employment and Training Administration,2,60,60,61,0,2026-12-07
-Farm Service Agency,2,6,16,27,2,2026-12-07
-Federal Energy Regulatory Commission,2,30,31,32,0,2026-12-07
-Federal Labor Relations Authority,2,0,0,0,2,2026-12-07
-Federal Motor Carrier Safety Administration,2,0,15,30,1,2026-12-07
-Federal Procurement Policy Office,2,30,30,30,0,2026-12-07
-Food and Nutrition Administration,2,31,46,61,0,2026-12-07
-Government Accountability Office,2,0,15,30,1,2026-12-07
-Government Ethics Office,2,0,0,0,2,2026-12-07
-Housing and Urban Development Department,2,30,31,32,0,2026-12-07
-Indian Health Service,2,60,60,60,0,2026-12-07
-Merit Systems Protection Board,2,21,26,32,1,2026-12-07
-Patent and Trademark Office,2,50,89,128,0,2026-12-07
-Railroad Retirement Board,2,30,30,30,0,2026-12-07
-Surface Transportation Board,2,30,30,30,0,2026-12-07
-Treasury Department,2,0,49,98,1,2026-12-07
-Veterans Affairs Department,2,30,794,1557,0,2026-12-07
-Architectural and Transportation Barriers Compliance Board,1,0,0,0,1,2026-12-07
-"Copyright Office, Library of Congress",1,48,48,48,0,2026-12-07
-Corporate Credit Unions,1,33,33,33,0,2026-12-07
-Economic Development Administration,1,842,842,842,0,2026-12-07
-Employee Benefits Security Administration,1,63,63,63,0,2026-12-07
-Engineers Corps,1,30,30,30,0,2026-12-07
-Federal Highway Administration,1,0,0,0,1,2026-12-07
-Federal Maritime Commission,1,0,0,0,1,2026-12-07
-Federal Mediation and Conciliation Service,1,0,0,0,1,2026-12-07
-Federal Mine Safety and Health Review Commission,1,0,0,0,1,2026-12-07
-Federal Transit Administration,1,0,0,0,1,2026-12-07
-Fiscal Service,1,0,0,0,1,2026-12-07
-General Services Administration,1,31,31,31,0,2026-12-07
-Indian Affairs Bureau,1,0,0,0,1,2026-12-07
-Labor Department,1,60,60,60,0,2026-12-07
-Legal Services Corporation,1,208,208,208,0,2026-12-07
-Management and Budget Office,1,30,30,30,0,2026-12-07
-National Aeronautics and Space Administration,1,47,47,47,0,2026-12-07
-National Mediation Board,1,0,0,0,1,2026-12-07
-Occupational Safety and Health Administration,1,30,30,30,0,2026-12-07
-Ocean Energy Management Bureau,1,0,0,0,1,2026-12-07
-Office of the Attorney General,1,32,32,32,0,2026-12-07
-Office of the Secretary of the Interior,1,0,0,0,1,2026-12-07
-Pension Benefit Guaranty Corporation,1,17,17,17,1,2026-12-07
-Prisons Bureau,1,30,30,30,0,2026-12-07
-Rural Business-Cooperative Service,1,15,15,15,1,2026-12-07
-Social Security Administration,1,120,120,120,0,2026-12-07
-Wage and Hour Division,1,60,60,60,0,2026-12-07
+Federal Aviation Administration,244,-21,35,167,56,2026-12-11
+Environmental Protection Agency,84,0,32,62,23,2026-12-11
+National Oceanic and Atmospheric Administration,75,-46,0,903,55,2026-12-11
+Coast Guard,71,-3,2,1004,60,2026-12-11
+Food and Drug Administration,54,-66,0,2559,43,2026-12-11
+Pipeline and Hazardous Materials Safety Administration,47,15,154,252,1,2026-12-11
+Federal Communications Commission,36,0,30,1096,17,2026-12-11
+Personnel Management Office,25,-52,30,92,9,2026-12-11
+National Credit Union Administration,22,0,33,792,4,2026-12-11
+Centers for Medicare & Medicaid Services,17,0,59,365,5,2026-12-11
+Nuclear Regulatory Commission,17,-2,62,77,4,2026-12-11
+Office of the Secretary,17,0,31,109,5,2026-12-11
+Agricultural Marketing Service,16,0,31,578,3,2026-12-11
+Fish and Wildlife Service,15,-1,30,1440,5,2026-12-11
+Drug Enforcement Administration,11,0,0,31,8,2026-12-11
+Federal Railroad Administration,11,30,30,60,0,2026-12-11
+Homeland Security Department,11,-5,30,61,5,2026-12-11
+Postal Service,11,0,30,214,5,2026-12-11
+State Department,10,0,28,735,5,2026-12-11
+Children and Families Administration,9,0,60,61,2,2026-12-11
+Energy Department,9,0,90,180,1,2026-12-11
+Internal Revenue Service,9,0,31,62,4,2026-12-11
+Surface Mining Reclamation and Enforcement Office,9,20,30,32,1,2026-12-11
+Commodity Futures Trading Commission,7,0,30,61,2,2026-12-11
+Consumer Product Safety Commission,7,0,60,107,2,2026-12-11
+Federal Reserve System,7,0,31,60,2,2026-12-11
+Foreign Assets Control Office,7,-2,0,0,7,2026-12-11
+Industry and Security Bureau,7,-2,0,120,6,2026-12-11
+U.S. Customs and Border Protection,7,0,1,61,5,2026-12-11
+Consumer Financial Protection Bureau,6,22,32,77,2,2026-12-11
+Justice Department,6,0,15,31,3,2026-12-11
+National Park Service,6,21,30,32,1,2026-12-11
+Education Department,5,0,32,365,2,2026-12-11
+Federal Deposit Insurance Corporation,5,0,35,62,2,2026-12-11
+Mine Safety and Health Administration,5,32,32,32,0,2026-12-11
+National Highway Traffic Safety Administration,5,0,0,61,3,2026-12-11
+Securities and Exchange Commission,5,0,0,939,4,2026-12-11
+Small Business Administration,5,0,0,60,3,2026-12-11
+Commerce Department,4,0,0,0,4,2026-12-11
+Copyright Royalty Board,4,0,0,0,4,2026-12-11
+Employment and Training Administration,4,-1,60,61,1,2026-12-11
+Federal Contract Compliance Programs Office,4,21,31,66,1,2026-12-11
+Financial Crimes Enforcement Network,4,-1,31,729,1,2026-12-11
+Alcohol and Tobacco Tax and Trade Bureau,3,30,30,30,0,2026-12-11
+Executive Office for Immigration Review,3,0,30,41,1,2026-12-11
+Federal Trade Commission,3,0,0,36,2,2026-12-11
+Forest Service,3,29,30,30,1,2026-12-11
+Health and Human Services Department,3,-1,0,62,2,2026-12-11
+Rural Housing Service,3,0,60,630,1,2026-12-11
+"Alcohol, Tobacco, Firearms, and Explosives Bureau",2,31,31,31,0,2026-12-11
+Animal and Plant Health Inspection Service,2,32,184,337,0,2026-12-11
+Comptroller of the Currency,2,33,60,87,0,2026-12-11
+Employee Benefits Security Administration,2,63,66,68,0,2026-12-11
+Equal Employment Opportunity Commission,2,60,90,120,0,2026-12-11
+Farm Service Agency,2,6,16,27,2,2026-12-11
+Federal Energy Regulatory Commission,2,30,31,32,0,2026-12-11
+Federal Labor Relations Authority,2,0,0,0,2,2026-12-11
+Federal Motor Carrier Safety Administration,2,0,15,30,1,2026-12-11
+Federal Procurement Policy Office,2,30,30,30,0,2026-12-11
+Food and Nutrition Administration,2,31,46,61,0,2026-12-11
+Government Accountability Office,2,0,15,30,1,2026-12-11
+Government Ethics Office,2,0,0,0,2,2026-12-11
+Housing and Urban Development Department,2,30,31,32,0,2026-12-11
+Indian Health Service,2,60,60,60,0,2026-12-11
+Merit Systems Protection Board,2,21,26,32,1,2026-12-11
+National Aeronautics and Space Administration,2,47,54,60,0,2026-12-11
+Patent and Trademark Office,2,50,89,128,0,2026-12-11
+Railroad Retirement Board,2,30,30,30,0,2026-12-11
+Surface Transportation Board,2,30,30,30,0,2026-12-11
+Treasury Department,2,0,49,98,1,2026-12-11
+Veterans Affairs Department,2,30,794,1557,0,2026-12-11
+Architectural and Transportation Barriers Compliance Board,1,0,0,0,1,2026-12-11
+"Copyright Office, Library of Congress",1,48,48,48,0,2026-12-11
+Corporate Credit Unions,1,33,33,33,0,2026-12-11
+Economic Development Administration,1,842,842,842,0,2026-12-11
+Engineers Corps,1,30,30,30,0,2026-12-11
+Federal Acquisition Security Council,1,30,30,30,0,2026-12-11
+Federal Highway Administration,1,0,0,0,1,2026-12-11
+Federal Maritime Commission,1,0,0,0,1,2026-12-11
+Federal Mediation and Conciliation Service,1,0,0,0,1,2026-12-11
+Federal Mine Safety and Health Review Commission,1,0,0,0,1,2026-12-11
+Federal Transit Administration,1,0,0,0,1,2026-12-11
+Fiscal Service,1,0,0,0,1,2026-12-11
+General Services Administration,1,31,31,31,0,2026-12-11
+Indian Affairs Bureau,1,0,0,0,1,2026-12-11
+Labor Department,1,60,60,60,0,2026-12-11
+Legal Services Corporation,1,208,208,208,0,2026-12-11
+Management and Budget Office,1,30,30,30,0,2026-12-11
+National Mediation Board,1,0,0,0,1,2026-12-11
+Occupational Safety and Health Administration,1,30,30,30,0,2026-12-11
+Ocean Energy Management Bureau,1,0,0,0,1,2026-12-11
+Office of the Attorney General,1,32,32,32,0,2026-12-11
+Office of the Secretary of the Interior,1,0,0,0,1,2026-12-11
+Pension Benefit Guaranty Corporation,1,17,17,17,1,2026-12-11
+Prisons Bureau,1,30,30,30,0,2026-12-11
+Rural Business-Cooperative Service,1,15,15,15,1,2026-12-11
+Social Security Administration,1,120,120,120,0,2026-12-11
+Wage and Hour Division,1,60,60,60,0,2026-12-11

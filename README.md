@@ -1,43 +1,44 @@
 # How long after publication a US federal rule takes effect
 
-Across 966 final rules in the Federal Register, the median gap between the publication
-date and the effective date is **30 days**. 374 of them take effect in under 30 days, and
-276 take effect on the day they are published or earlier — 227 on the day itself and 49
+Across 1,029 final rules in the Federal Register, the median gap between the publication
+date and the effective date is **30 days**. 406 of them take effect in under 30 days, and
+296 take effect on the day they are published or earlier — 244 on the day itself and 52
 with an effective date **before** the day of publication. The longest gap is 2,559 days
-(the FDA's revision of the National Drug Code format) and the shortest is −66.
+(Food and Drug Administration, Revising the National Drug Code Format and Drug Label Barcode Requirements) and the shortest is −66.
 
 | | Rules |
 |---|---|
-| 30 days or more between publication and effect | 592 |
-| exactly 30 days | 113 |
-| under 30 days | 374 |
-| effective on the publication date | 227 |
-| effective before the publication date | 49 |
+| 30 days or more between publication and effect | 623 |
+| exactly 30 days | 117 |
+| under 30 days | 406 |
+| effective on the publication date | 244 |
+| effective before the publication date | 52 |
 
-By agency, for the 19 agencies with ten or more rules here:
+By agency, the eleven with the most rules here. `by-agency.csv` carries the same columns
+for the 19 agencies with ten or more rules and for all 98 agencies in the file.
 
 | Agency | Rules | Shortest | Median | Longest | Under 30 days |
 |---|---|---|---|---|---|
-| Federal Aviation Administration | 231 | −21 | 35 | 167 | 52 |
-| Environmental Protection Agency | 81 | 0 | 32 | 62 | 22 |
-| National Oceanic and Atmospheric Administration | 70 | −46 | 0 | 903 | 52 |
-| Coast Guard | 66 | −3 | 2 | 1004 | 55 |
-| Food and Drug Administration | 47 | −66 | 0 | 2559 | 37 |
+| Federal Aviation Administration | 244 | −21 | 35 | 167 | 56 |
+| Environmental Protection Agency | 84 | 0 | 32 | 62 | 23 |
+| National Oceanic and Atmospheric Administration | 75 | −46 | 0 | 903 | 55 |
+| Coast Guard | 71 | −3 | 2 | 1004 | 60 |
+| Food and Drug Administration | 54 | −66 | 0 | 2559 | 43 |
 | Pipeline and Hazardous Materials Safety Administration | 47 | 15 | 154 | 252 | 1 |
-| Federal Communications Commission | 35 | 0 | 30 | 1096 | 16 |
-| Personnel Management Office | 23 | −52 | 30 | 92 | 8 |
+| Federal Communications Commission | 36 | 0 | 30 | 1096 | 17 |
+| Personnel Management Office | 25 | −52 | 30 | 92 | 9 |
 | National Credit Union Administration | 22 | 0 | 33 | 792 | 4 |
 | Centers for Medicare & Medicaid Services | 17 | 0 | 59 | 365 | 5 |
-| Nuclear Regulatory Commission | 16 | −2 | 48 | 77 | 4 |
+| Nuclear Regulatory Commission | 17 | −2 | 62 | 77 | 4 |
 
-The whole table, all 96 agencies, is in [`by-agency.csv`](by-agency.csv).
+The whole table, all 98 agencies, is in [`by-agency.csv`](by-agency.csv).
 
 ## The files
 
 | File | Rows | What a row is |
 |---|---|---|
-| [`rule-notice-days.csv`](rule-notice-days.csv) | 966 | one final rule: its publication and effective dates, the days between them, the agency, the CFR parts, our record, the Federal Register page and the rule's own DATES sentence |
-| [`by-agency.csv`](by-agency.csv) | 96 | one agency: rules held, shortest, median and longest gap, and how many of its rules take effect under 30 days after publication |
+| [`rule-notice-days.csv`](rule-notice-days.csv) | 1029 | one final rule: its publication and effective dates, the days between them, the agency, the CFR parts, our record, the Federal Register page and the rule's own DATES sentence |
+| [`by-agency.csv`](by-agency.csv) | 98 | one agency: rules held, shortest, median and longest gap, and how many of its rules take effect under 30 days after publication |
 
 ```
 agency,document_number,rule_title,publication_date,effective_date,notice_days_ours,under_30_days_ours,...
@@ -62,15 +63,19 @@ unusual or wrong, and no row here can tell you which exception an agency relied 
 negative gap means the effective date printed on the rule precedes the date the rule was
 published, which happens and is visible in the row's own DATES sentence.
 
-One more caution: these 966 rules are the window our register covers, not every final rule
+One more caution: these 1,029 rules are the window our register covers, not every final rule
 ever made, so the medians describe this set. The window is stated on the register's page.
+
+Every figure on this page is written by the builder out of the two CSVs beside it, so the
+page cannot say one thing while the files say another.
 
 ## Sources
 
 The Federal Register's own API (`federalregister.gov/api/v1/documents.json`, final rules
 by effective date), read per rule with its DATES paragraph quoted. The register behind
 these files is at <https://referencesource.org/federal-rules-taking-effect/>, is re-read
-on a schedule, and `last_read` on every row is the date it was last confirmed.
+on a schedule, and `last_read` on every row is the date it was last confirmed. This build
+read it as last confirmed on 2026-12-11.
 
 ## Licence and provenance
 
